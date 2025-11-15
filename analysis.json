@@ -1,0 +1,2658 @@
+{
+  "project_name": "MyProject",
+  "overview": "This project is a Java-based web application for managing a movie rental service, with controllers for actors, categories, customers, films, and staff. The codebase consists of 42 files and 35 classes, with a total of 249 methods. The complexity of the methods varies from low to high, with a focus on functionalities like user authentication, data retrieval, and CRUD operations.",
+  "purpose": "The main business purpose of this application is to manage a database for a film rental company, including actors, categories, customers, films, inventory, orders, and rentals.",
+  "technology_stack": [
+    "Java",
+    "Maven",
+    "Spring Boot",
+    "Spring MVC"
+  ],
+  "architecture_pattern": "MVC",
+  "total_files": 42,
+  "total_lines": 2594,
+  "files": [
+    {
+      "path": ".mvn\\wrapper\\MavenWrapperDownloader.java",
+      "name": "MavenWrapperDownloader.java",
+      "extension": ".java",
+      "lines": 118,
+      "size": 4951
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\SakilaProjectApplication.java",
+      "name": "SakilaProjectApplication.java",
+      "extension": ".java",
+      "lines": 13,
+      "size": 357
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\ActorController.java",
+      "name": "ActorController.java",
+      "extension": ".java",
+      "lines": 61,
+      "size": 2522
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\CategoryController.java",
+      "name": "CategoryController.java",
+      "extension": ".java",
+      "lines": 40,
+      "size": 1503
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\CustomerController.java",
+      "name": "CustomerController.java",
+      "extension": ".java",
+      "lines": 103,
+      "size": 4622
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\FilmController.java",
+      "name": "FilmController.java",
+      "extension": ".java",
+      "lines": 137,
+      "size": 5386
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\MainController.java",
+      "name": "MainController.java",
+      "extension": ".java",
+      "lines": 24,
+      "size": 502
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\StaffController.java",
+      "name": "StaffController.java",
+      "extension": ".java",
+      "lines": 37,
+      "size": 1621
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Actor.java",
+      "name": "Actor.java",
+      "extension": ".java",
+      "lines": 71,
+      "size": 1660
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Category.java",
+      "name": "Category.java",
+      "extension": ".java",
+      "lines": 59,
+      "size": 1362
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Customer.java",
+      "name": "Customer.java",
+      "extension": ".java",
+      "lines": 108,
+      "size": 2637
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Film.java",
+      "name": "Film.java",
+      "extension": ".java",
+      "lines": 157,
+      "size": 4032
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmActor.java",
+      "name": "FilmActor.java",
+      "extension": ".java",
+      "lines": 60,
+      "size": 1393
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmActorPK.java",
+      "name": "FilmActorPK.java",
+      "extension": ".java",
+      "lines": 45,
+      "size": 1019
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmCategory.java",
+      "name": "FilmCategory.java",
+      "extension": ".java",
+      "lines": 60,
+      "size": 1429
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmCategoryPK.java",
+      "name": "FilmCategoryPK.java",
+      "extension": ".java",
+      "lines": 45,
+      "size": 1057
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmText.java",
+      "name": "FilmText.java",
+      "extension": ".java",
+      "lines": 57,
+      "size": 1319
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Inventory.java",
+      "name": "Inventory.java",
+      "extension": ".java",
+      "lines": 55,
+      "size": 1285
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Order.java",
+      "name": "Order.java",
+      "extension": ".java",
+      "lines": 37,
+      "size": 749
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Rental.java",
+      "name": "Rental.java",
+      "extension": ".java",
+      "lines": 106,
+      "size": 2567
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Staff.java",
+      "name": "Staff.java",
+      "extension": ".java",
+      "lines": 135,
+      "size": 3219
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\respositories\\ActorRepository.java",
+      "name": "ActorRepository.java",
+      "extension": ".java",
+      "lines": 15,
+      "size": 639
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\respositories\\CategoryRepository.java",
+      "name": "CategoryRepository.java",
+      "extension": ".java",
+      "lines": 10,
+      "size": 346
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\respositories\\CustomerRepository.java",
+      "name": "CustomerRepository.java",
+      "extension": ".java",
+      "lines": 36,
+      "size": 1497
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\respositories\\FilmRepository.java",
+      "name": "FilmRepository.java",
+      "extension": ".java",
+      "lines": 33,
+      "size": 1505
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\respositories\\InventoryRepository.java",
+      "name": "InventoryRepository.java",
+      "extension": ".java",
+      "lines": 26,
+      "size": 1062
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\respositories\\RentalRepository.java",
+      "name": "RentalRepository.java",
+      "extension": ".java",
+      "lines": 16,
+      "size": 620
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\respositories\\StaffRepository.java",
+      "name": "StaffRepository.java",
+      "extension": ".java",
+      "lines": 15,
+      "size": 597
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\securingweb\\FailureHandler.java",
+      "name": "FailureHandler.java",
+      "extension": ".java",
+      "lines": 20,
+      "size": 747
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\securingweb\\MvcConfig.java",
+      "name": "MvcConfig.java",
+      "extension": ".java",
+      "lines": 16,
+      "size": 700
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\securingweb\\SuccessHandler.java",
+      "name": "SuccessHandler.java",
+      "extension": ".java",
+      "lines": 44,
+      "size": 1861
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\securingweb\\UserDetailsServiceImpl.java",
+      "name": "UserDetailsServiceImpl.java",
+      "extension": ".java",
+      "lines": 45,
+      "size": 1898
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\securingweb\\WebSecurityConfig.java",
+      "name": "WebSecurityConfig.java",
+      "extension": ".java",
+      "lines": 79,
+      "size": 3126
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\ActorService.java",
+      "name": "ActorService.java",
+      "extension": ".java",
+      "lines": 44,
+      "size": 1280
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\CategoryService.java",
+      "name": "CategoryService.java",
+      "extension": ".java",
+      "lines": 26,
+      "size": 721
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\CustomerService.java",
+      "name": "CustomerService.java",
+      "extension": ".java",
+      "lines": 49,
+      "size": 1489
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\FilmService.java",
+      "name": "FilmService.java",
+      "extension": ".java",
+      "lines": 56,
+      "size": 1459
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\InventoryService.java",
+      "name": "InventoryService.java",
+      "extension": ".java",
+      "lines": 36,
+      "size": 1050
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\RentalService.java",
+      "name": "RentalService.java",
+      "extension": ".java",
+      "lines": 35,
+      "size": 1188
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\StaffService.java",
+      "name": "StaffService.java",
+      "extension": ".java",
+      "lines": 24,
+      "size": 682
+    },
+    {
+      "path": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\MockTests.java",
+      "name": "MockTests.java",
+      "extension": ".java",
+      "lines": 409,
+      "size": 15083
+    },
+    {
+      "path": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\SakilaProjectApplicationTests.java",
+      "name": "SakilaProjectApplicationTests.java",
+      "extension": ".java",
+      "lines": 32,
+      "size": 865
+    }
+  ],
+  "classes": [
+    {
+      "name": "MavenWrapperDownloader",
+      "type": "Class",
+      "file": ".mvn\\wrapper\\MavenWrapperDownloader.java",
+      "methods": [
+        "main",
+        "downloadFileFromURL",
+        "getPasswordAuthentication"
+      ],
+      "line": 22,
+      "description": "MavenWrapperDownloader is a class responsible for downloading files from a URL using password authentication.",
+      "responsibilities": [
+        "The main method serves as the entry point for the class, executing the necessary steps to download a file from a URL.",
+        "The downloadFileFromURL method handles the actual downloading process, retrieving the file content from the specified URL.",
+        "The getPasswordAuthentication method is responsible for providing the necessary authentication credentials (e.g., username and password) for accessing the URL."
+      ]
+    },
+    {
+      "name": "SakilaProjectApplication",
+      "type": "Class",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\SakilaProjectApplication.java",
+      "methods": [
+        "main"
+      ],
+      "line": 7,
+      "description": "SakilaProjectApplication is a class that serves as the entry point for the Sakila project application.",
+      "responsibilities": [
+        "Initialize and run the main method for the Sakila project application.",
+        "Handle the execution flow and control the overall functionality of the application."
+      ]
+    },
+    {
+      "name": "ActorController",
+      "type": "Controller",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\ActorController.java",
+      "methods": [
+        "ActorController",
+        "findActorById",
+        "getActorFullNameFromID"
+      ],
+      "line": 15,
+      "description": "The ActorController class is responsible for handling actor-related operations in the system.",
+      "responsibilities": [
+        "Initialize the ActorController.",
+        "Find an actor by their ID.",
+        "Retrieve the full name of an actor based on their ID."
+      ]
+    },
+    {
+      "name": "CategoryController",
+      "type": "Controller",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\CategoryController.java",
+      "methods": [
+        "CategoryController",
+        "getCategories",
+        "getCategoryById"
+      ],
+      "line": 12,
+      "description": "The CategoryController class manages the operations related to categories in the system.",
+      "responsibilities": [
+        "Initialize the CategoryController.",
+        "Retrieve a list of categories.",
+        "Retrieve a specific category by its ID."
+      ]
+    },
+    {
+      "name": "CustomerController",
+      "type": "Controller",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\CustomerController.java",
+      "methods": [
+        "CustomerController",
+        "currentUser"
+      ],
+      "line": 26,
+      "description": "CustomerController class is responsible for managing customer-related operations in the system.",
+      "responsibilities": [
+        "Handle customer-related requests and interactions within the system.",
+        "Manage customer data and information.",
+        "Implement logic for retrieving and updating current user information."
+      ]
+    },
+    {
+      "name": "FilmController",
+      "type": "Controller",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\FilmController.java",
+      "methods": [
+        "FilmController",
+        "getFilms",
+        "getFilmDetails",
+        "showEditProductPage",
+        "deleteProduct",
+        "findFilmByID"
+      ],
+      "line": 34,
+      "description": "The FilmController class manages the interaction between the user interface and the film data in the system.",
+      "responsibilities": [
+        "Retrieve a list of films from the database.",
+        "Retrieve details of a specific film.",
+        "Handle editing and deleting film records."
+      ]
+    },
+    {
+      "name": "MainController",
+      "type": "Controller",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\MainController.java",
+      "methods": [
+        "home",
+        "login",
+        "account"
+      ],
+      "line": 7,
+      "description": "MainController is responsible for handling requests related to the home page, login functionality, and user account management.",
+      "responsibilities": [
+        "Display the home page and handle related actions.",
+        "Manage user login functionality.",
+        "Handle user account management tasks such as updating information and settings."
+      ]
+    },
+    {
+      "name": "StaffController",
+      "type": "Controller",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\StaffController.java",
+      "methods": [
+        "StaffController",
+        "currentUser"
+      ],
+      "line": 15,
+      "description": "The StaffController class manages staff-related operations within the system.",
+      "responsibilities": [
+        "Initialize and manage the StaffController.",
+        "Retrieve information about the current user.",
+        "Handle interactions between the system and staff members."
+      ]
+    },
+    {
+      "name": "Actor",
+      "type": "Class",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Actor.java",
+      "methods": [
+        "getActorId",
+        "setActorId",
+        "getFirstName",
+        "setFirstName",
+        "getLastName",
+        "setLastName",
+        "getLastUpdate",
+        "setLastUpdate",
+        "equals",
+        "hashCode"
+      ],
+      "line": 9,
+      "description": "The Actor class represents an actor in a system.",
+      "responsibilities": [
+        "Store and retrieve the actor's ID.",
+        "Store and retrieve the actor's first name and last name.",
+        "Store and retrieve the last update timestamp for the actor."
+      ]
+    },
+    {
+      "name": "Category",
+      "type": "Class",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Category.java",
+      "methods": [
+        "getCategoryId",
+        "setCategoryId",
+        "getName",
+        "setName",
+        "getLastUpdate",
+        "setLastUpdate",
+        "equals",
+        "hashCode"
+      ],
+      "line": 9,
+      "description": "The Category class represents a category entity in a system.",
+      "responsibilities": [
+        "Store and retrieve the category ID.",
+        "Store and retrieve the category name.",
+        "Store and retrieve the last update timestamp of the category."
+      ]
+    },
+    {
+      "name": "Customer",
+      "type": "Class",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Customer.java",
+      "methods": [
+        "getCustomerId",
+        "setCustomerId",
+        "getFirstName",
+        "setFirstName",
+        "getLastName",
+        "setLastName",
+        "getEmail",
+        "setEmail",
+        "getActive",
+        "setActive",
+        "getCreateDate",
+        "setCreateDate",
+        "getLastUpdate",
+        "setLastUpdate",
+        "equals",
+        "hashCode"
+      ],
+      "line": 11
+    },
+    {
+      "name": "Film",
+      "type": "Class",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Film.java",
+      "methods": [
+        "getFilmId",
+        "setFilmId",
+        "getTitle",
+        "setTitle",
+        "getDescription",
+        "setDescription",
+        "getReleaseYear",
+        "setReleaseYear",
+        "getRentalDuration",
+        "setRentalDuration",
+        "getRentalRate",
+        "setRentalRate",
+        "getLength",
+        "setLength",
+        "getReplacementCost",
+        "setReplacementCost",
+        "getRating",
+        "setRating",
+        "getSpecialFeatures",
+        "setSpecialFeatures",
+        "getLastUpdate",
+        "setLastUpdate",
+        "equals",
+        "hashCode"
+      ],
+      "line": 12
+    },
+    {
+      "name": "FilmActor",
+      "type": "Class",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmActor.java",
+      "methods": [
+        "getActorId",
+        "setActorId",
+        "getFilmId",
+        "setFilmId",
+        "getLastUpdate",
+        "setLastUpdate",
+        "equals",
+        "hashCode"
+      ],
+      "line": 10
+    },
+    {
+      "name": "FilmActorPK",
+      "type": "Class",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmActorPK.java",
+      "methods": [
+        "getActorId",
+        "setActorId",
+        "getFilmId",
+        "setFilmId",
+        "equals",
+        "hashCode"
+      ],
+      "line": 8
+    },
+    {
+      "name": "FilmCategory",
+      "type": "Class",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmCategory.java",
+      "methods": [
+        "getFilmId",
+        "setFilmId",
+        "getCategoryId",
+        "setCategoryId",
+        "getLastUpdate",
+        "setLastUpdate",
+        "equals",
+        "hashCode"
+      ],
+      "line": 10
+    },
+    {
+      "name": "FilmCategoryPK",
+      "type": "Class",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmCategoryPK.java",
+      "methods": [
+        "getFilmId",
+        "setFilmId",
+        "getCategoryId",
+        "setCategoryId",
+        "equals",
+        "hashCode"
+      ],
+      "line": 8
+    },
+    {
+      "name": "FilmText",
+      "type": "Class",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmText.java",
+      "methods": [
+        "getFilmId",
+        "setFilmId",
+        "getTitle",
+        "setTitle",
+        "getDescription",
+        "setDescription",
+        "equals",
+        "hashCode"
+      ],
+      "line": 8
+    },
+    {
+      "name": "Inventory",
+      "type": "Class",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Inventory.java",
+      "methods": [
+        "getInventoryId",
+        "setInventoryId",
+        "getFilmId",
+        "setFilmId",
+        "getLastUpdate",
+        "setLastUpdate",
+        "equals",
+        "hashCode"
+      ],
+      "line": 8
+    },
+    {
+      "name": "Order",
+      "type": "Class",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Order.java",
+      "methods": [
+        "Order",
+        "getCustomer",
+        "setCustomer",
+        "getFilm",
+        "setFilm",
+        "getRental",
+        "setRental"
+      ],
+      "line": 3
+    },
+    {
+      "name": "Rental",
+      "type": "Class",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Rental.java",
+      "methods": [
+        "getRentalId",
+        "setRentalId",
+        "getRentalDate",
+        "setRentalDate",
+        "getInventoryId",
+        "setInventoryId",
+        "getCustomerId",
+        "setCustomerId",
+        "getReturnDate",
+        "setReturnDate",
+        "getStaffId",
+        "setStaffId",
+        "getLastUpdate",
+        "setLastUpdate",
+        "equals",
+        "hashCode"
+      ],
+      "line": 8
+    },
+    {
+      "name": "Staff",
+      "type": "Class",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Staff.java",
+      "methods": [
+        "getStaffId",
+        "setStaffId",
+        "getFirstName",
+        "setFirstName",
+        "getLastName",
+        "setLastName",
+        "getPicture",
+        "setPicture",
+        "getEmail",
+        "setEmail",
+        "getActive",
+        "setActive",
+        "getUsername",
+        "setUsername",
+        "getPassword",
+        "setPassword",
+        "getLastUpdate",
+        "setLastUpdate",
+        "equals",
+        "hashCode"
+      ],
+      "line": 12
+    },
+    {
+      "name": "FailureHandler",
+      "type": "Class",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\securingweb\\FailureHandler.java",
+      "methods": [
+        "handle"
+      ],
+      "line": 14
+    },
+    {
+      "name": "MvcConfig",
+      "type": "Class",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\securingweb\\MvcConfig.java",
+      "methods": [
+        "addViewControllers"
+      ],
+      "line": 9
+    },
+    {
+      "name": "SuccessHandler",
+      "type": "Class",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\securingweb\\SuccessHandler.java",
+      "methods": [
+        "DefaultRedirectStrategy",
+        "onAuthenticationSuccess"
+      ],
+      "line": 17
+    },
+    {
+      "name": "UserDetailsServiceImpl",
+      "type": "Service",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\securingweb\\UserDetailsServiceImpl.java",
+      "methods": [
+        "loadUserByUsername"
+      ],
+      "line": 16
+    },
+    {
+      "name": "WebSecurityConfig",
+      "type": "Class",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\securingweb\\WebSecurityConfig.java",
+      "methods": [
+        "configure",
+        "userDetailsService",
+        "passwordEncoder",
+        "authenticationProvider",
+        "configure"
+      ],
+      "line": 17
+    },
+    {
+      "name": "ActorService",
+      "type": "Service",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\ActorService.java",
+      "methods": [
+        "ActorService",
+        "getAllActors",
+        "getActorByID",
+        "getActorsByFullName",
+        "getActorsByFirstName",
+        "getActorsByLastName",
+        "getActorFullNameFromID"
+      ],
+      "line": 10
+    },
+    {
+      "name": "CategoryService",
+      "type": "Service",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\CategoryService.java",
+      "methods": [
+        "CategoryService",
+        "getAllCategories",
+        "getByCategoryId"
+      ],
+      "line": 10
+    },
+    {
+      "name": "CustomerService",
+      "type": "Service",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\CustomerService.java",
+      "methods": [
+        "CustomerService",
+        "getAllCustomers",
+        "getCustomersByFirstName",
+        "getCustomersByLastName",
+        "getCustomersByFullName",
+        "getCustomerByID",
+        "getCustomerByEmail",
+        "save",
+        "getCustomerCount"
+      ],
+      "line": 11
+    },
+    {
+      "name": "FilmService",
+      "type": "Service",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\FilmService.java",
+      "methods": [
+        "FilmService",
+        "getAllFilms",
+        "getFilmByID",
+        "getFilmsByTitle",
+        "getAvailableFilms",
+        "getAvailableFilmCount",
+        "getFilmsByCategory",
+        "getFilmsByActor",
+        "save",
+        "deleteFilmById"
+      ],
+      "line": 12
+    },
+    {
+      "name": "InventoryService",
+      "type": "Service",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\InventoryService.java",
+      "methods": [
+        "InventoryService",
+        "getAllInventory",
+        "getInventoriesById",
+        "deleteInventoryItemById",
+        "getInventoryCount"
+      ],
+      "line": 11
+    },
+    {
+      "name": "RentalService",
+      "type": "Service",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\RentalService.java",
+      "methods": [
+        "RentalService",
+        "getRentalsByCustomer",
+        "addRental"
+      ],
+      "line": 12
+    },
+    {
+      "name": "StaffService",
+      "type": "Service",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\StaffService.java",
+      "methods": [
+        "StaffService",
+        "getAllStaff",
+        "getStaffByUsername"
+      ],
+      "line": 10
+    },
+    {
+      "name": "MockTests",
+      "type": "Class",
+      "file": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\MockTests.java",
+      "methods": [
+        "init",
+        "testActorById",
+        "testActorByFirstName",
+        "testActorByLastName",
+        "testActorByMore",
+        "testActorByFullName",
+        "testFilmByID",
+        "testFilmByDescritption",
+        "testFilmByRating",
+        "testFilmByLength",
+        "testFilmByName",
+        "testFilmByDescription",
+        "testFilms",
+        "testCategoryById",
+        "testCategoryByName",
+        "testCustomerById",
+        "testCustomer",
+        "testStaff",
+        "testFilmController",
+        "testFilmController2",
+        "testCategory",
+        "testCategory2",
+        "testActorController1",
+        "testCustomerController",
+        "testCustomerController2",
+        "testInventory",
+        "testRental",
+        "testCategoryByTimeStamp"
+      ],
+      "line": 26
+    },
+    {
+      "name": "SakilaProjectApplicationTests",
+      "type": "Class",
+      "file": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\SakilaProjectApplicationTests.java",
+      "methods": [
+        "MainController1",
+        "MainController2",
+        "MainController3"
+      ],
+      "line": 9
+    }
+  ],
+  "methods": [
+    {
+      "name": "main",
+      "signature": "public static void main(String args[]) {",
+      "complexity": "Medium",
+      "file": ".mvn\\wrapper\\MavenWrapperDownloader.java",
+      "line": 49
+    },
+    {
+      "name": "downloadFileFromURL",
+      "signature": "private static void downloadFileFromURL(String urlString, File destination) throws Exception {",
+      "complexity": "Medium",
+      "file": ".mvn\\wrapper\\MavenWrapperDownloader.java",
+      "line": 98
+    },
+    {
+      "name": "getPasswordAuthentication",
+      "signature": "protected PasswordAuthentication getPasswordAuthentication() {",
+      "complexity": "Low",
+      "file": ".mvn\\wrapper\\MavenWrapperDownloader.java",
+      "line": 104
+    },
+    {
+      "name": "main",
+      "signature": "public static void main(String[] args) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\SakilaProjectApplication.java",
+      "line": 9
+    },
+    {
+      "name": "ActorController",
+      "signature": "public ActorController(FilmService filmService, ActorService actorService) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\ActorController.java",
+      "line": 21
+    },
+    {
+      "name": "findActorById",
+      "signature": "public Actor findActorById(Integer id) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\ActorController.java",
+      "line": 53
+    },
+    {
+      "name": "getActorFullNameFromID",
+      "signature": "public String getActorFullNameFromID(Integer id){",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\ActorController.java",
+      "line": 57
+    },
+    {
+      "name": "CategoryController",
+      "signature": "public CategoryController(FilmService filmService, CategoryService categoryService) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\CategoryController.java",
+      "line": 18
+    },
+    {
+      "name": "getCategories",
+      "signature": "public String getCategories(ModelMap modelMap) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\CategoryController.java",
+      "line": 24
+    },
+    {
+      "name": "getCategoryById",
+      "signature": "public Category getCategoryById(Integer id) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\CategoryController.java",
+      "line": 36
+    },
+    {
+      "name": "CustomerController",
+      "signature": "public CustomerController(CustomerService customerService, RentalService rentalService, InventoryService inventoryService, FilmService filmService) {",
+      "complexity": "High",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\CustomerController.java",
+      "line": 34
+    },
+    {
+      "name": "currentUser",
+      "signature": "public String currentUser(ModelMap modelMap, HttpServletRequest request) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\CustomerController.java",
+      "line": 42
+    },
+    {
+      "name": "FilmController",
+      "signature": "public FilmController(FilmService filmService, InventoryService inventoryService, RentalService rentalService, CustomerService customerService) {",
+      "complexity": "High",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\FilmController.java",
+      "line": 42
+    },
+    {
+      "name": "getFilms",
+      "signature": "public String getFilms(ModelMap modelMap, @RequestParam(value = \"title\", defaultValue = \"ALL FILMS\") String filter) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\FilmController.java",
+      "line": 50
+    },
+    {
+      "name": "getFilmDetails",
+      "signature": "public String getFilmDetails(ModelMap modelMap, @RequestParam(value = \"id\") Integer id) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\FilmController.java",
+      "line": 66
+    },
+    {
+      "name": "showEditProductPage",
+      "signature": "public ModelAndView showEditProductPage(@PathVariable(name = \"id\") int id) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\FilmController.java",
+      "line": 118
+    },
+    {
+      "name": "deleteProduct",
+      "signature": "public String deleteProduct(@PathVariable(name = \"id\") int id) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\FilmController.java",
+      "line": 127
+    },
+    {
+      "name": "findFilmByID",
+      "signature": "public Film findFilmByID(Integer id) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\FilmController.java",
+      "line": 133
+    },
+    {
+      "name": "home",
+      "signature": "public String home() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\MainController.java",
+      "line": 10
+    },
+    {
+      "name": "login",
+      "signature": "public String login() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\MainController.java",
+      "line": 15
+    },
+    {
+      "name": "account",
+      "signature": "public String account(){",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\MainController.java",
+      "line": 20
+    },
+    {
+      "name": "StaffController",
+      "signature": "public StaffController(StaffService staffService, CustomerService customerService, InventoryService inventoryService) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\StaffController.java",
+      "line": 21
+    },
+    {
+      "name": "currentUser",
+      "signature": "public String currentUser(ModelMap modelMap, HttpServletRequest request) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\StaffController.java",
+      "line": 27
+    },
+    {
+      "name": "getActorId",
+      "signature": "public int getActorId() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Actor.java",
+      "line": 17
+    },
+    {
+      "name": "setActorId",
+      "signature": "public void setActorId(int actorId) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Actor.java",
+      "line": 21
+    },
+    {
+      "name": "getFirstName",
+      "signature": "public String getFirstName() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Actor.java",
+      "line": 27
+    },
+    {
+      "name": "setFirstName",
+      "signature": "public void setFirstName(String firstName) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Actor.java",
+      "line": 31
+    },
+    {
+      "name": "getLastName",
+      "signature": "public String getLastName() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Actor.java",
+      "line": 37
+    },
+    {
+      "name": "setLastName",
+      "signature": "public void setLastName(String lastName) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Actor.java",
+      "line": 41
+    },
+    {
+      "name": "getLastUpdate",
+      "signature": "public Timestamp getLastUpdate() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Actor.java",
+      "line": 47
+    },
+    {
+      "name": "setLastUpdate",
+      "signature": "public void setLastUpdate(Timestamp lastUpdate) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Actor.java",
+      "line": 51
+    },
+    {
+      "name": "equals",
+      "signature": "public boolean equals(Object o) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Actor.java",
+      "line": 56
+    },
+    {
+      "name": "hashCode",
+      "signature": "public int hashCode() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Actor.java",
+      "line": 67
+    },
+    {
+      "name": "getCategoryId",
+      "signature": "public int getCategoryId() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Category.java",
+      "line": 16
+    },
+    {
+      "name": "setCategoryId",
+      "signature": "public void setCategoryId(int categoryId) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Category.java",
+      "line": 20
+    },
+    {
+      "name": "getName",
+      "signature": "public String getName() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Category.java",
+      "line": 26
+    },
+    {
+      "name": "setName",
+      "signature": "public void setName(String name) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Category.java",
+      "line": 30
+    },
+    {
+      "name": "getLastUpdate",
+      "signature": "public Timestamp getLastUpdate() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Category.java",
+      "line": 36
+    },
+    {
+      "name": "setLastUpdate",
+      "signature": "public void setLastUpdate(Timestamp lastUpdate) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Category.java",
+      "line": 40
+    },
+    {
+      "name": "equals",
+      "signature": "public boolean equals(Object o) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Category.java",
+      "line": 45
+    },
+    {
+      "name": "hashCode",
+      "signature": "public int hashCode() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Category.java",
+      "line": 55
+    },
+    {
+      "name": "getCustomerId",
+      "signature": "public int getCustomerId() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Customer.java",
+      "line": 22
+    },
+    {
+      "name": "setCustomerId",
+      "signature": "public void setCustomerId(int customerId) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Customer.java",
+      "line": 26
+    },
+    {
+      "name": "getFirstName",
+      "signature": "public String getFirstName() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Customer.java",
+      "line": 32
+    },
+    {
+      "name": "setFirstName",
+      "signature": "public void setFirstName(String firstName) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Customer.java",
+      "line": 36
+    },
+    {
+      "name": "getLastName",
+      "signature": "public String getLastName() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Customer.java",
+      "line": 42
+    },
+    {
+      "name": "setLastName",
+      "signature": "public void setLastName(String lastName) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Customer.java",
+      "line": 46
+    },
+    {
+      "name": "getEmail",
+      "signature": "public String getEmail() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Customer.java",
+      "line": 52
+    },
+    {
+      "name": "setEmail",
+      "signature": "public void setEmail(String email) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Customer.java",
+      "line": 56
+    },
+    {
+      "name": "getActive",
+      "signature": "public byte getActive() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Customer.java",
+      "line": 62
+    },
+    {
+      "name": "setActive",
+      "signature": "public void setActive(byte active) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Customer.java",
+      "line": 66
+    },
+    {
+      "name": "getCreateDate",
+      "signature": "public Timestamp getCreateDate() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Customer.java",
+      "line": 72
+    },
+    {
+      "name": "setCreateDate",
+      "signature": "public void setCreateDate(Timestamp createDate) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Customer.java",
+      "line": 76
+    },
+    {
+      "name": "getLastUpdate",
+      "signature": "public Timestamp getLastUpdate() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Customer.java",
+      "line": 82
+    },
+    {
+      "name": "setLastUpdate",
+      "signature": "public void setLastUpdate(Timestamp lastUpdate) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Customer.java",
+      "line": 86
+    },
+    {
+      "name": "equals",
+      "signature": "public boolean equals(Object o) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Customer.java",
+      "line": 91
+    },
+    {
+      "name": "hashCode",
+      "signature": "public int hashCode() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Customer.java",
+      "line": 105
+    },
+    {
+      "name": "getFilmId",
+      "signature": "public int getFilmId() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Film.java",
+      "line": 27
+    },
+    {
+      "name": "setFilmId",
+      "signature": "public void setFilmId(int filmId) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Film.java",
+      "line": 31
+    },
+    {
+      "name": "getTitle",
+      "signature": "public String getTitle() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Film.java",
+      "line": 37
+    },
+    {
+      "name": "setTitle",
+      "signature": "public void setTitle(String title) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Film.java",
+      "line": 41
+    },
+    {
+      "name": "getDescription",
+      "signature": "public String getDescription() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Film.java",
+      "line": 47
+    },
+    {
+      "name": "setDescription",
+      "signature": "public void setDescription(String description) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Film.java",
+      "line": 51
+    },
+    {
+      "name": "getReleaseYear",
+      "signature": "public int getReleaseYear() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Film.java",
+      "line": 57
+    },
+    {
+      "name": "setReleaseYear",
+      "signature": "public void setReleaseYear(int releaseYear) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Film.java",
+      "line": 61
+    },
+    {
+      "name": "getRentalDuration",
+      "signature": "public Integer getRentalDuration() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Film.java",
+      "line": 67
+    },
+    {
+      "name": "setRentalDuration",
+      "signature": "public void setRentalDuration(Integer rentalDuration) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Film.java",
+      "line": 71
+    },
+    {
+      "name": "getRentalRate",
+      "signature": "public BigDecimal getRentalRate() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Film.java",
+      "line": 77
+    },
+    {
+      "name": "setRentalRate",
+      "signature": "public void setRentalRate(BigDecimal rentalRate) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Film.java",
+      "line": 81
+    },
+    {
+      "name": "getLength",
+      "signature": "public Integer getLength() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Film.java",
+      "line": 87
+    },
+    {
+      "name": "setLength",
+      "signature": "public void setLength(Integer length) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Film.java",
+      "line": 91
+    },
+    {
+      "name": "getReplacementCost",
+      "signature": "public BigDecimal getReplacementCost() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Film.java",
+      "line": 97
+    },
+    {
+      "name": "setReplacementCost",
+      "signature": "public void setReplacementCost(BigDecimal replacementCost) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Film.java",
+      "line": 101
+    },
+    {
+      "name": "getRating",
+      "signature": "public String getRating() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Film.java",
+      "line": 107
+    },
+    {
+      "name": "setRating",
+      "signature": "public void setRating(String rating) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Film.java",
+      "line": 111
+    },
+    {
+      "name": "getSpecialFeatures",
+      "signature": "public String getSpecialFeatures() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Film.java",
+      "line": 117
+    },
+    {
+      "name": "setSpecialFeatures",
+      "signature": "public void setSpecialFeatures(String specialFeatures) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Film.java",
+      "line": 121
+    },
+    {
+      "name": "getLastUpdate",
+      "signature": "public Timestamp getLastUpdate() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Film.java",
+      "line": 127
+    },
+    {
+      "name": "setLastUpdate",
+      "signature": "public void setLastUpdate(Timestamp lastUpdate) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Film.java",
+      "line": 131
+    },
+    {
+      "name": "equals",
+      "signature": "public boolean equals(Object o) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Film.java",
+      "line": 136
+    },
+    {
+      "name": "hashCode",
+      "signature": "public int hashCode() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Film.java",
+      "line": 154
+    },
+    {
+      "name": "getActorId",
+      "signature": "public int getActorId() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmActor.java",
+      "line": 18
+    },
+    {
+      "name": "setActorId",
+      "signature": "public void setActorId(int actorId) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmActor.java",
+      "line": 22
+    },
+    {
+      "name": "getFilmId",
+      "signature": "public int getFilmId() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmActor.java",
+      "line": 28
+    },
+    {
+      "name": "setFilmId",
+      "signature": "public void setFilmId(int filmId) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmActor.java",
+      "line": 32
+    },
+    {
+      "name": "getLastUpdate",
+      "signature": "public Timestamp getLastUpdate() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmActor.java",
+      "line": 38
+    },
+    {
+      "name": "setLastUpdate",
+      "signature": "public void setLastUpdate(Timestamp lastUpdate) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmActor.java",
+      "line": 42
+    },
+    {
+      "name": "equals",
+      "signature": "public boolean equals(Object o) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmActor.java",
+      "line": 47
+    },
+    {
+      "name": "hashCode",
+      "signature": "public int hashCode() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmActor.java",
+      "line": 57
+    },
+    {
+      "name": "getActorId",
+      "signature": "public Integer getActorId() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmActorPK.java",
+      "line": 14
+    },
+    {
+      "name": "setActorId",
+      "signature": "public void setActorId(int actorId) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmActorPK.java",
+      "line": 18
+    },
+    {
+      "name": "getFilmId",
+      "signature": "public int getFilmId() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmActorPK.java",
+      "line": 24
+    },
+    {
+      "name": "setFilmId",
+      "signature": "public void setFilmId(int filmId) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmActorPK.java",
+      "line": 28
+    },
+    {
+      "name": "equals",
+      "signature": "public boolean equals(Object o) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmActorPK.java",
+      "line": 33
+    },
+    {
+      "name": "hashCode",
+      "signature": "public int hashCode() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmActorPK.java",
+      "line": 42
+    },
+    {
+      "name": "getFilmId",
+      "signature": "public int getFilmId() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmCategory.java",
+      "line": 18
+    },
+    {
+      "name": "setFilmId",
+      "signature": "public void setFilmId(Integer filmId) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmCategory.java",
+      "line": 22
+    },
+    {
+      "name": "getCategoryId",
+      "signature": "public int getCategoryId() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmCategory.java",
+      "line": 28
+    },
+    {
+      "name": "setCategoryId",
+      "signature": "public void setCategoryId(Integer categoryId) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmCategory.java",
+      "line": 32
+    },
+    {
+      "name": "getLastUpdate",
+      "signature": "public Timestamp getLastUpdate() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmCategory.java",
+      "line": 38
+    },
+    {
+      "name": "setLastUpdate",
+      "signature": "public void setLastUpdate(Timestamp lastUpdate) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmCategory.java",
+      "line": 42
+    },
+    {
+      "name": "equals",
+      "signature": "public boolean equals(Object o) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmCategory.java",
+      "line": 47
+    },
+    {
+      "name": "hashCode",
+      "signature": "public int hashCode() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmCategory.java",
+      "line": 57
+    },
+    {
+      "name": "getFilmId",
+      "signature": "public int getFilmId() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmCategoryPK.java",
+      "line": 14
+    },
+    {
+      "name": "setFilmId",
+      "signature": "public void setFilmId(int filmId) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmCategoryPK.java",
+      "line": 18
+    },
+    {
+      "name": "getCategoryId",
+      "signature": "public int getCategoryId() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmCategoryPK.java",
+      "line": 24
+    },
+    {
+      "name": "setCategoryId",
+      "signature": "public void setCategoryId(int categoryId) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmCategoryPK.java",
+      "line": 28
+    },
+    {
+      "name": "equals",
+      "signature": "public boolean equals(Object o) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmCategoryPK.java",
+      "line": 33
+    },
+    {
+      "name": "hashCode",
+      "signature": "public int hashCode() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmCategoryPK.java",
+      "line": 42
+    },
+    {
+      "name": "getFilmId",
+      "signature": "public int getFilmId() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmText.java",
+      "line": 15
+    },
+    {
+      "name": "setFilmId",
+      "signature": "public void setFilmId(int filmId) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmText.java",
+      "line": 19
+    },
+    {
+      "name": "getTitle",
+      "signature": "public String getTitle() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmText.java",
+      "line": 25
+    },
+    {
+      "name": "setTitle",
+      "signature": "public void setTitle(String title) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmText.java",
+      "line": 29
+    },
+    {
+      "name": "getDescription",
+      "signature": "public String getDescription() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmText.java",
+      "line": 35
+    },
+    {
+      "name": "setDescription",
+      "signature": "public void setDescription(String description) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmText.java",
+      "line": 39
+    },
+    {
+      "name": "equals",
+      "signature": "public boolean equals(Object o) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmText.java",
+      "line": 44
+    },
+    {
+      "name": "hashCode",
+      "signature": "public int hashCode() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmText.java",
+      "line": 54
+    },
+    {
+      "name": "getInventoryId",
+      "signature": "public int getInventoryId() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Inventory.java",
+      "line": 15
+    },
+    {
+      "name": "setInventoryId",
+      "signature": "public void setInventoryId(int inventoryId) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Inventory.java",
+      "line": 19
+    },
+    {
+      "name": "getFilmId",
+      "signature": "public int getFilmId() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Inventory.java",
+      "line": 24
+    },
+    {
+      "name": "setFilmId",
+      "signature": "public void setFilmId(int filmId) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Inventory.java",
+      "line": 28
+    },
+    {
+      "name": "getLastUpdate",
+      "signature": "public Timestamp getLastUpdate() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Inventory.java",
+      "line": 34
+    },
+    {
+      "name": "setLastUpdate",
+      "signature": "public void setLastUpdate(Timestamp lastUpdate) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Inventory.java",
+      "line": 38
+    },
+    {
+      "name": "equals",
+      "signature": "public boolean equals(Object o) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Inventory.java",
+      "line": 43
+    },
+    {
+      "name": "hashCode",
+      "signature": "public int hashCode() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Inventory.java",
+      "line": 52
+    },
+    {
+      "name": "Order",
+      "signature": "public Order(Customer customer, Film film, Rental rental) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Order.java",
+      "line": 8
+    },
+    {
+      "name": "getCustomer",
+      "signature": "public Customer getCustomer() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Order.java",
+      "line": 14
+    },
+    {
+      "name": "setCustomer",
+      "signature": "public void setCustomer(Customer customer) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Order.java",
+      "line": 18
+    },
+    {
+      "name": "getFilm",
+      "signature": "public Film getFilm() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Order.java",
+      "line": 22
+    },
+    {
+      "name": "setFilm",
+      "signature": "public void setFilm(Film film) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Order.java",
+      "line": 26
+    },
+    {
+      "name": "getRental",
+      "signature": "public Rental getRental() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Order.java",
+      "line": 30
+    },
+    {
+      "name": "setRental",
+      "signature": "public void setRental(Rental rental) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Order.java",
+      "line": 34
+    },
+    {
+      "name": "getRentalId",
+      "signature": "public int getRentalId() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Rental.java",
+      "line": 19
+    },
+    {
+      "name": "setRentalId",
+      "signature": "public void setRentalId(int rentalId) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Rental.java",
+      "line": 23
+    },
+    {
+      "name": "getRentalDate",
+      "signature": "public Timestamp getRentalDate() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Rental.java",
+      "line": 29
+    },
+    {
+      "name": "setRentalDate",
+      "signature": "public void setRentalDate(Timestamp rentalDate) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Rental.java",
+      "line": 33
+    },
+    {
+      "name": "getInventoryId",
+      "signature": "public int getInventoryId() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Rental.java",
+      "line": 40
+    },
+    {
+      "name": "setInventoryId",
+      "signature": "public void setInventoryId(int inventoryId) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Rental.java",
+      "line": 44
+    },
+    {
+      "name": "getCustomerId",
+      "signature": "public int getCustomerId() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Rental.java",
+      "line": 50
+    },
+    {
+      "name": "setCustomerId",
+      "signature": "public void setCustomerId(int customerId) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Rental.java",
+      "line": 54
+    },
+    {
+      "name": "getReturnDate",
+      "signature": "public Timestamp getReturnDate() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Rental.java",
+      "line": 60
+    },
+    {
+      "name": "setReturnDate",
+      "signature": "public void setReturnDate(Timestamp returnDate) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Rental.java",
+      "line": 64
+    },
+    {
+      "name": "getStaffId",
+      "signature": "public int getStaffId() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Rental.java",
+      "line": 70
+    },
+    {
+      "name": "setStaffId",
+      "signature": "public void setStaffId(int staffId) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Rental.java",
+      "line": 74
+    },
+    {
+      "name": "getLastUpdate",
+      "signature": "public Timestamp getLastUpdate() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Rental.java",
+      "line": 80
+    },
+    {
+      "name": "setLastUpdate",
+      "signature": "public void setLastUpdate(Timestamp lastUpdate) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Rental.java",
+      "line": 84
+    },
+    {
+      "name": "equals",
+      "signature": "public boolean equals(Object o) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Rental.java",
+      "line": 89
+    },
+    {
+      "name": "hashCode",
+      "signature": "public int hashCode() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Rental.java",
+      "line": 103
+    },
+    {
+      "name": "getStaffId",
+      "signature": "public int getStaffId() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Staff.java",
+      "line": 25
+    },
+    {
+      "name": "setStaffId",
+      "signature": "public void setStaffId(int staffId) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Staff.java",
+      "line": 29
+    },
+    {
+      "name": "getFirstName",
+      "signature": "public String getFirstName() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Staff.java",
+      "line": 35
+    },
+    {
+      "name": "setFirstName",
+      "signature": "public void setFirstName(String firstName) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Staff.java",
+      "line": 39
+    },
+    {
+      "name": "getLastName",
+      "signature": "public String getLastName() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Staff.java",
+      "line": 45
+    },
+    {
+      "name": "setLastName",
+      "signature": "public void setLastName(String lastName) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Staff.java",
+      "line": 49
+    },
+    {
+      "name": "getPicture",
+      "signature": "public byte[] getPicture() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Staff.java",
+      "line": 55
+    },
+    {
+      "name": "setPicture",
+      "signature": "public void setPicture(byte[] picture) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Staff.java",
+      "line": 59
+    },
+    {
+      "name": "getEmail",
+      "signature": "public String getEmail() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Staff.java",
+      "line": 65
+    },
+    {
+      "name": "setEmail",
+      "signature": "public void setEmail(String email) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Staff.java",
+      "line": 69
+    },
+    {
+      "name": "getActive",
+      "signature": "public byte getActive() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Staff.java",
+      "line": 75
+    },
+    {
+      "name": "setActive",
+      "signature": "public void setActive(byte active) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Staff.java",
+      "line": 79
+    },
+    {
+      "name": "getUsername",
+      "signature": "public String getUsername() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Staff.java",
+      "line": 85
+    },
+    {
+      "name": "setUsername",
+      "signature": "public void setUsername(String username) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Staff.java",
+      "line": 89
+    },
+    {
+      "name": "getPassword",
+      "signature": "public String getPassword() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Staff.java",
+      "line": 95
+    },
+    {
+      "name": "setPassword",
+      "signature": "public void setPassword(String password) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Staff.java",
+      "line": 99
+    },
+    {
+      "name": "getLastUpdate",
+      "signature": "public Timestamp getLastUpdate() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Staff.java",
+      "line": 105
+    },
+    {
+      "name": "setLastUpdate",
+      "signature": "public void setLastUpdate(Timestamp lastUpdate) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Staff.java",
+      "line": 109
+    },
+    {
+      "name": "equals",
+      "signature": "public boolean equals(Object o) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Staff.java",
+      "line": 114
+    },
+    {
+      "name": "hashCode",
+      "signature": "public int hashCode() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Staff.java",
+      "line": 130
+    },
+    {
+      "name": "handle",
+      "signature": "public void handle(HttpServletRequest request, HttpServletResponse response, AccessDeniedException e) throws IOException, ServletException {",
+      "complexity": "High",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\securingweb\\FailureHandler.java",
+      "line": 17
+    },
+    {
+      "name": "addViewControllers",
+      "signature": "public void addViewControllers(ViewControllerRegistry registry) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\securingweb\\MvcConfig.java",
+      "line": 10
+    },
+    {
+      "name": "DefaultRedirectStrategy",
+      "signature": "private RedirectStrategy redirectStrategy = new DefaultRedirectStrategy();",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\securingweb\\SuccessHandler.java",
+      "line": 19
+    },
+    {
+      "name": "onAuthenticationSuccess",
+      "signature": "public void onAuthenticationSuccess(HttpServletRequest request, HttpServletResponse response, Authentication authentication) throws IOException, ServletException {",
+      "complexity": "High",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\securingweb\\SuccessHandler.java",
+      "line": 22
+    },
+    {
+      "name": "loadUserByUsername",
+      "signature": "public UserDetails loadUserByUsername(String anyUsername) throws UsernameNotFoundException {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\securingweb\\UserDetailsServiceImpl.java",
+      "line": 25
+    },
+    {
+      "name": "configure",
+      "signature": "protected void configure(HttpSecurity http) throws Exception { //Defines which URL paths should be secured and which should not",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\securingweb\\WebSecurityConfig.java",
+      "line": 29
+    },
+    {
+      "name": "userDetailsService",
+      "signature": "public UserDetailsService userDetailsService() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\securingweb\\WebSecurityConfig.java",
+      "line": 58
+    },
+    {
+      "name": "passwordEncoder",
+      "signature": "public PasswordEncoder passwordEncoder() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\securingweb\\WebSecurityConfig.java",
+      "line": 63
+    },
+    {
+      "name": "authenticationProvider",
+      "signature": "public DaoAuthenticationProvider authenticationProvider() {",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\securingweb\\WebSecurityConfig.java",
+      "line": 68
+    },
+    {
+      "name": "configure",
+      "signature": "protected void configure(AuthenticationManagerBuilder auth) throws Exception {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\securingweb\\WebSecurityConfig.java",
+      "line": 76
+    },
+    {
+      "name": "ActorService",
+      "signature": "public ActorService(ActorRepository actorRepository){",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\ActorService.java",
+      "line": 14
+    },
+    {
+      "name": "getAllActors",
+      "signature": "public List<Actor> getAllActors(){",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\ActorService.java",
+      "line": 18
+    },
+    {
+      "name": "getActorByID",
+      "signature": "public Actor getActorByID(int id){",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\ActorService.java",
+      "line": 22
+    },
+    {
+      "name": "getActorsByFullName",
+      "signature": "public List<Actor> getActorsByFullName(String firstName, String lastName){",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\ActorService.java",
+      "line": 26
+    },
+    {
+      "name": "getActorsByFirstName",
+      "signature": "public List<Actor> getActorsByFirstName(String firstName){",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\ActorService.java",
+      "line": 30
+    },
+    {
+      "name": "getActorsByLastName",
+      "signature": "public List<Actor> getActorsByLastName(String lastName){",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\ActorService.java",
+      "line": 34
+    },
+    {
+      "name": "getActorFullNameFromID",
+      "signature": "public String getActorFullNameFromID(Integer id){",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\ActorService.java",
+      "line": 38
+    },
+    {
+      "name": "CategoryService",
+      "signature": "public CategoryService(CategoryRepository categoryRepository){",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\CategoryService.java",
+      "line": 14
+    },
+    {
+      "name": "getAllCategories",
+      "signature": "public List<Category> getAllCategories(){",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\CategoryService.java",
+      "line": 18
+    },
+    {
+      "name": "getByCategoryId",
+      "signature": "public Category getByCategoryId(Integer id){",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\CategoryService.java",
+      "line": 22
+    },
+    {
+      "name": "CustomerService",
+      "signature": "public CustomerService(CustomerRepository customerRepository){",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\CustomerService.java",
+      "line": 14
+    },
+    {
+      "name": "getAllCustomers",
+      "signature": "public List<Customer> getAllCustomers(){",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\CustomerService.java",
+      "line": 18
+    },
+    {
+      "name": "getCustomersByFirstName",
+      "signature": "public List<Customer> getCustomersByFirstName(String firstName){",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\CustomerService.java",
+      "line": 22
+    },
+    {
+      "name": "getCustomersByLastName",
+      "signature": "public List<Customer> getCustomersByLastName(String lastName){",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\CustomerService.java",
+      "line": 26
+    },
+    {
+      "name": "getCustomersByFullName",
+      "signature": "public List<Customer> getCustomersByFullName(String firstName, String lastName){",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\CustomerService.java",
+      "line": 30
+    },
+    {
+      "name": "getCustomerByID",
+      "signature": "public Customer getCustomerByID(int id){",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\CustomerService.java",
+      "line": 34
+    },
+    {
+      "name": "getCustomerByEmail",
+      "signature": "public Customer getCustomerByEmail(String email) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\CustomerService.java",
+      "line": 38
+    },
+    {
+      "name": "save",
+      "signature": "public void save(Customer customer) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\CustomerService.java",
+      "line": 42
+    },
+    {
+      "name": "getCustomerCount",
+      "signature": "public Integer getCustomerCount(){",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\CustomerService.java",
+      "line": 46
+    },
+    {
+      "name": "FilmService",
+      "signature": "public FilmService(FilmRepository filmRepository){",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\FilmService.java",
+      "line": 16
+    },
+    {
+      "name": "getAllFilms",
+      "signature": "public List<Film> getAllFilms(){",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\FilmService.java",
+      "line": 20
+    },
+    {
+      "name": "getFilmByID",
+      "signature": "public Film getFilmByID(int id){",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\FilmService.java",
+      "line": 24
+    },
+    {
+      "name": "getFilmsByTitle",
+      "signature": "public List<Film> getFilmsByTitle(String title){",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\FilmService.java",
+      "line": 28
+    },
+    {
+      "name": "getAvailableFilms",
+      "signature": "public List<Film> getAvailableFilms(){",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\FilmService.java",
+      "line": 32
+    },
+    {
+      "name": "getAvailableFilmCount",
+      "signature": "public Integer getAvailableFilmCount(Integer id){",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\FilmService.java",
+      "line": 36
+    },
+    {
+      "name": "getFilmsByCategory",
+      "signature": "public List<Film> getFilmsByCategory(Integer id){",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\FilmService.java",
+      "line": 40
+    },
+    {
+      "name": "getFilmsByActor",
+      "signature": "public List<Film> getFilmsByActor(Integer id){",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\FilmService.java",
+      "line": 44
+    },
+    {
+      "name": "save",
+      "signature": "public void save(Film film) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\FilmService.java",
+      "line": 48
+    },
+    {
+      "name": "deleteFilmById",
+      "signature": "public void deleteFilmById(int id) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\FilmService.java",
+      "line": 52
+    },
+    {
+      "name": "InventoryService",
+      "signature": "public InventoryService(InventoryRepository inventoryRepository){",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\InventoryService.java",
+      "line": 15
+    },
+    {
+      "name": "getAllInventory",
+      "signature": "public List<Inventory> getAllInventory(){",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\InventoryService.java",
+      "line": 19
+    },
+    {
+      "name": "getInventoriesById",
+      "signature": "public Inventory getInventoriesById(Integer id){",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\InventoryService.java",
+      "line": 23
+    },
+    {
+      "name": "deleteInventoryItemById",
+      "signature": "public void deleteInventoryItemById(Integer id){",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\InventoryService.java",
+      "line": 28
+    },
+    {
+      "name": "getInventoryCount",
+      "signature": "public Integer getInventoryCount(){",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\InventoryService.java",
+      "line": 32
+    },
+    {
+      "name": "RentalService",
+      "signature": "public RentalService(RentalRepository rentalRepository) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\RentalService.java",
+      "line": 16
+    },
+    {
+      "name": "getRentalsByCustomer",
+      "signature": "public List<Rental> getRentalsByCustomer(Integer id){",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\RentalService.java",
+      "line": 20
+    },
+    {
+      "name": "addRental",
+      "signature": "public void addRental(int inventoryId, int customerId, Timestamp returnDate){",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\RentalService.java",
+      "line": 24
+    },
+    {
+      "name": "StaffService",
+      "signature": "public StaffService(StaffRepository staffRepository) {",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\StaffService.java",
+      "line": 13
+    },
+    {
+      "name": "getAllStaff",
+      "signature": "public List<Staff> getAllStaff(){",
+      "complexity": "Low",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\StaffService.java",
+      "line": 17
+    },
+    {
+      "name": "getStaffByUsername",
+      "signature": "public Staff getStaffByUsername(String username){",
+      "complexity": "Medium",
+      "file": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\StaffService.java",
+      "line": 21
+    },
+    {
+      "name": "init",
+      "signature": "public void init() {",
+      "complexity": "Low",
+      "file": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\MockTests.java",
+      "line": 76
+    },
+    {
+      "name": "testActorById",
+      "signature": "public void testActorById() {",
+      "complexity": "Low",
+      "file": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\MockTests.java",
+      "line": 80
+    },
+    {
+      "name": "testActorByFirstName",
+      "signature": "public void testActorByFirstName() {",
+      "complexity": "Low",
+      "file": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\MockTests.java",
+      "line": 90
+    },
+    {
+      "name": "testActorByLastName",
+      "signature": "public void testActorByLastName() {",
+      "complexity": "Low",
+      "file": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\MockTests.java",
+      "line": 100
+    },
+    {
+      "name": "testActorByMore",
+      "signature": "public void testActorByMore() {",
+      "complexity": "Low",
+      "file": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\MockTests.java",
+      "line": 110
+    },
+    {
+      "name": "testActorByFullName",
+      "signature": "public void testActorByFullName() {",
+      "complexity": "Low",
+      "file": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\MockTests.java",
+      "line": 122
+    },
+    {
+      "name": "testFilmByID",
+      "signature": "public void testFilmByID() {",
+      "complexity": "Low",
+      "file": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\MockTests.java",
+      "line": 135
+    },
+    {
+      "name": "testFilmByDescritption",
+      "signature": "public void testFilmByDescritption() {",
+      "complexity": "Low",
+      "file": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\MockTests.java",
+      "line": 147
+    },
+    {
+      "name": "testFilmByRating",
+      "signature": "public void testFilmByRating() {",
+      "complexity": "Low",
+      "file": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\MockTests.java",
+      "line": 157
+    },
+    {
+      "name": "testFilmByLength",
+      "signature": "public void testFilmByLength() {",
+      "complexity": "Low",
+      "file": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\MockTests.java",
+      "line": 167
+    },
+    {
+      "name": "testFilmByName",
+      "signature": "public void testFilmByName() {",
+      "complexity": "Low",
+      "file": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\MockTests.java",
+      "line": 177
+    },
+    {
+      "name": "testFilmByDescription",
+      "signature": "public void testFilmByDescription() {",
+      "complexity": "Low",
+      "file": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\MockTests.java",
+      "line": 187
+    },
+    {
+      "name": "testFilms",
+      "signature": "public void testFilms() {",
+      "complexity": "Low",
+      "file": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\MockTests.java",
+      "line": 198
+    },
+    {
+      "name": "testCategoryById",
+      "signature": "public void testCategoryById() {",
+      "complexity": "Low",
+      "file": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\MockTests.java",
+      "line": 219
+    },
+    {
+      "name": "testCategoryByName",
+      "signature": "public void testCategoryByName() {",
+      "complexity": "Low",
+      "file": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\MockTests.java",
+      "line": 228
+    },
+    {
+      "name": "testCustomerById",
+      "signature": "public void testCustomerById() {",
+      "complexity": "Low",
+      "file": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\MockTests.java",
+      "line": 238
+    },
+    {
+      "name": "testCustomer",
+      "signature": "public void testCustomer() {",
+      "complexity": "Low",
+      "file": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\MockTests.java",
+      "line": 247
+    },
+    {
+      "name": "testStaff",
+      "signature": "public void testStaff() {",
+      "complexity": "Low",
+      "file": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\MockTests.java",
+      "line": 266
+    },
+    {
+      "name": "testFilmController",
+      "signature": "public void testFilmController() {",
+      "complexity": "Low",
+      "file": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\MockTests.java",
+      "line": 290
+    },
+    {
+      "name": "testFilmController2",
+      "signature": "public void testFilmController2() {",
+      "complexity": "Low",
+      "file": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\MockTests.java",
+      "line": 298
+    },
+    {
+      "name": "testCategory",
+      "signature": "public void testCategory() {",
+      "complexity": "Low",
+      "file": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\MockTests.java",
+      "line": 306
+    },
+    {
+      "name": "testCategory2",
+      "signature": "public void testCategory2() {",
+      "complexity": "Low",
+      "file": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\MockTests.java",
+      "line": 314
+    },
+    {
+      "name": "testActorController1",
+      "signature": "public void testActorController1() {",
+      "complexity": "Low",
+      "file": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\MockTests.java",
+      "line": 322
+    },
+    {
+      "name": "testCustomerController",
+      "signature": "public void testCustomerController() {",
+      "complexity": "Low",
+      "file": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\MockTests.java",
+      "line": 330
+    },
+    {
+      "name": "testCustomerController2",
+      "signature": "public void testCustomerController2() {",
+      "complexity": "Low",
+      "file": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\MockTests.java",
+      "line": 339
+    },
+    {
+      "name": "testInventory",
+      "signature": "public void testInventory() {",
+      "complexity": "Low",
+      "file": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\MockTests.java",
+      "line": 347
+    },
+    {
+      "name": "testRental",
+      "signature": "public void testRental() {",
+      "complexity": "Low",
+      "file": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\MockTests.java",
+      "line": 368
+    },
+    {
+      "name": "testCategoryByTimeStamp",
+      "signature": "public void testCategoryByTimeStamp() {",
+      "complexity": "Low",
+      "file": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\MockTests.java",
+      "line": 399
+    },
+    {
+      "name": "MainController1",
+      "signature": "public void MainController1() {",
+      "complexity": "Low",
+      "file": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\SakilaProjectApplicationTests.java",
+      "line": 12
+    },
+    {
+      "name": "MainController2",
+      "signature": "public void MainController2() {",
+      "complexity": "Low",
+      "file": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\SakilaProjectApplicationTests.java",
+      "line": 19
+    },
+    {
+      "name": "MainController3",
+      "signature": "public void MainController3() {",
+      "complexity": "Low",
+      "file": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\SakilaProjectApplicationTests.java",
+      "line": 26
+    }
+  ],
+  "complexity_summary": {
+    "total_methods": 249,
+    "low_complexity": 120,
+    "medium_complexity": 125,
+    "high_complexity": 4
+  },
+  "key_insights": [
+    "The codebase contains a significant number of controller classes, indicating a likely MVC architecture.",
+    "There is a focus on medium complexity methods in the controllers, suggesting a balance between simplicity and functionality.",
+    "The entities classes represent database tables, indicating an ORM framework like Hibernate may be in use.",
+    "The presence of a downloadFileFromURL method suggests the application may involve file handling or external data retrieval.",
+    "The StaffController class has methods for managing actor information, indicating a potential user management or authentication feature."
+  ]
+}
